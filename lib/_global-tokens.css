@@ -59,88 +59,14 @@
 }
 
 html {
-  --sys-shape-corner-none: 0px;
-  --sys-shape-corner-extra-small: 4px;
-  --sys-shape-corner-small: 8px;
-  --sys-shape-corner-medium: 12px;
-  --sys-shape-corner-large: 16px;
-  --sys-shape-corner-large-increased: 20px;
-  --sys-shape-corner-extra-large: 28px;
-  --sys-shape-corner-extra-large-increased: 32px;
-  --sys-shape-corner-extra-extra-large: 48px;
-  --sys-shape-corner-full: 9999px;
+  /* Typography */
 
-  /* ----------------------------------------------------- */
-  /* EXPRESSIVE MOTION - SPATIAL ANIMATIONS (movement)      */
-  /* ----------------------------------------------------- */
-
-  /* Small UI movement (quick feedback) 
-     Example: switch thumb sliding, button press motion */
-  --sys-motion-spring-fast-spatial: cubic-bezier(0.42, 1.67, 0.21, 0.9);
-  --sys-motion-spring-fast-spatial-duration: 350ms;
-
-  /* Medium-size movements (default, use most often)
-     Example: bottom sheet sliding up, navigation rail expanding */
-  --sys-motion-spring-default-spatial: cubic-bezier(0.38, 1.21, 0.22, 1);
-  --sys-motion-spring-default-spatial-duration: 500ms;
-
-  /* Large or fullscreen movements (smooth & slower) 
-     Example: fullscreen dialog, screen transition, hero card expand */
-  --sys-motion-spring-slow-spatial: cubic-bezier(0.39, 1.29, 0.35, 0.98);
-  --sys-motion-spring-slow-spatial-duration: 650ms;
-
-  /* ----------------------------------------------------- */
-  /* EXPRESSIVE MOTION - EFFECTS ANIMATIONS (visual props)  */
-  /* ----------------------------------------------------- */
-
-  /* Tiny feedback visual effect (very quick) 
-     Example: switch handle color change, small icon tint */
-  --sys-motion-spring-fast-effects: cubic-bezier(0.31, 0.94, 0.34, 1);
-  --sys-motion-spring-fast-effects-duration: 150ms;
-
-  /* Medium visual effects (default, use most often) 
-     Example: opacity fade inside navigation rail, subtle highlight */
-  --sys-motion-spring-default-effects: cubic-bezier(0.34, 0.8, 0.34, 1);
-  --sys-motion-spring-default-effects-duration: 200ms;
-
-  /* Large/fullscreen effects (slower, smooth) 
-     Example: full content refresh fade, modal background fade-in */
-  --sys-motion-spring-slow-effects: cubic-bezier(0.34, 0.88, 0.34, 1);
-  --sys-motion-spring-slow-effects-duration: 300ms;
-}
-
-/* Focus ring motion: expands beyond its resting width, then settles back. */
-html {
-  --focus-ring-motion-spring: linear(0 0%, 2.5 25%, 2.5 50%, 1 100%);
-  --focus-ring-motion-spring-duration: 350ms;
-}
-
-html {
-  --sys-measurement-space-0: 0px;
-  --sys-measurement-space-25: 2px;
-  --sys-measurement-space-50: 4px;
-  --sys-measurement-space-75: 6px;
-  --sys-measurement-space-100: 8px;
-  --sys-measurement-space-125: 10px;
-  --sys-measurement-space-150: 12px;
-  --sys-measurement-space-175: 14px;
-  --sys-measurement-space-200: 16px;
-  --sys-measurement-space-250: 20px;
-  --sys-measurement-space-300: 24px;
-  --sys-measurement-space-400: 32px;
-  --sys-measurement-space-450: 36px;
-  --sys-measurement-space-500: 40px;
-  --sys-measurement-space-600: 48px;
-  --sys-measurement-space-700: 56px;
-  --sys-measurement-space-800: 64px;
-  --sys-measurement-space-900: 72px;
-}
-
-html {
   --ref-typeface-brand: var(--ref-typeface-base);
   --ref-typeface-plain: var(--ref-typeface-base);
   --ref-typeface-emphasized-brand: var(--ref-typeface-brand);
   --ref-typeface-emphasized-plain: var(--ref-typeface-plain);
+
+  /* Baseline */
 
   --sys-typescale-body-large: 400 1rem/1.5rem var(--ref-typeface-plain), var(--ref-typeface-generic);
   --sys-typescale-body-medium: 400 0.875rem/1.25rem var(--ref-typeface-plain), var(--ref-typeface-generic);
@@ -159,6 +85,7 @@ html {
   --sys-typescale-title-small: 500 0.875rem/1.25rem var(--ref-typeface-plain), var(--ref-typeface-generic);
 
   /* Emphasized */
+
   --sys-typescale-emphasized-body-large: 500 1rem/1.5rem var(--ref-typeface-emphasized-plain), var(--ref-typeface-generic);
   --sys-typescale-emphasized-body-medium: 500 0.875rem/1.25rem var(--ref-typeface-emphasized-plain), var(--ref-typeface-generic);
   --sys-typescale-emphasized-body-small: 500 0.75rem/1rem var(--ref-typeface-emphasized-plain), var(--ref-typeface-generic);
@@ -174,13 +101,68 @@ html {
   --sys-typescale-emphasized-title-large: 500 1.375rem/1.75rem var(--ref-typeface-emphasized-brand), var(--ref-typeface-generic);
   --sys-typescale-emphasized-title-medium: 700 1rem/1.5rem var(--ref-typeface-emphasized-plain), var(--ref-typeface-generic);
   --sys-typescale-emphasized-title-small: 700 0.875rem/1.25rem var(--ref-typeface-emphasized-plain), var(--ref-typeface-generic);
-}
 
-/* ----------------------------------------------------- */
-/* ELEVATION (BOX-SHADOW) TOKENS                         */
-/* ----------------------------------------------------- */
+  /* Shape corners */
 
-html {
+  --sys-shape-corner-none: 0px;
+  --sys-shape-corner-extra-small: 4px;
+  --sys-shape-corner-small: 8px;
+  --sys-shape-corner-medium: 12px;
+  --sys-shape-corner-large: 16px;
+  --sys-shape-corner-large-increased: 20px;
+  --sys-shape-corner-extra-large: 28px;
+  --sys-shape-corner-extra-large-increased: 32px;
+  --sys-shape-corner-extra-extra-large: 48px;
+  --sys-shape-corner-full: 9999px;
+
+  /* Motion */
+
+  /* Spatial motion */
+
+  --sys-motion-spring-fast-spatial: cubic-bezier(0.42, 1.67, 0.21, 0.9);
+  --sys-motion-spring-fast-spatial-duration: 350ms;
+  --sys-motion-spring-default-spatial: cubic-bezier(0.38, 1.21, 0.22, 1);
+  --sys-motion-spring-default-spatial-duration: 500ms;
+  --sys-motion-spring-slow-spatial: cubic-bezier(0.39, 1.29, 0.35, 0.98);
+  --sys-motion-spring-slow-spatial-duration: 650ms;
+
+  /* Effects motion */
+
+  --sys-motion-spring-fast-effects: cubic-bezier(0.31, 0.94, 0.34, 1);
+  --sys-motion-spring-fast-effects-duration: 150ms;
+  --sys-motion-spring-default-effects: cubic-bezier(0.34, 0.8, 0.34, 1);
+  --sys-motion-spring-default-effects-duration: 200ms;
+  --sys-motion-spring-slow-effects: cubic-bezier(0.34, 0.88, 0.34, 1);
+  --sys-motion-spring-slow-effects-duration: 300ms;
+
+  /* Focus ring motion */
+
+  --focus-ring-motion-spring: linear(0 0%, 2.5 25%, 2.5 50%, 1 100%);
+  --focus-ring-motion-spring-duration: 350ms;
+
+  /* Spacing */
+
+  --sys-measurement-space-0: 0px;
+  --sys-measurement-space-25: 2px;
+  --sys-measurement-space-50: 4px;
+  --sys-measurement-space-75: 6px;
+  --sys-measurement-space-100: 8px;
+  --sys-measurement-space-125: 10px;
+  --sys-measurement-space-150: 12px;
+  --sys-measurement-space-175: 14px;
+  --sys-measurement-space-200: 16px;
+  --sys-measurement-space-250: 20px;
+  --sys-measurement-space-300: 24px;
+  --sys-measurement-space-400: 32px;
+  --sys-measurement-space-450: 36px;
+  --sys-measurement-space-500: 40px;
+  --sys-measurement-space-600: 48px;
+  --sys-measurement-space-700: 56px;
+  --sys-measurement-space-800: 64px;
+  --sys-measurement-space-900: 72px;
+
+  /* Elevation (Box-Shadow) */
+
   --sys-elevation-level-0: none;
   --sys-elevation-level-1: 0px 1px 2px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
   --sys-elevation-level-2: 0px 1px 2px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15);
