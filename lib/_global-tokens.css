@@ -29,7 +29,7 @@
 }
 
 @property --ref-typeface-generic {
-  syntax: "serif | sans-serif | system-ui | monospace | cursive | fantasy | math | ui-serif | ui-sans-serif | ui-monospace | ui-rounded";
+  syntax: "serif | sans-serif | system-ui | monospace | cursive | fantasy | math";
   inherits: false;
   initial-value: sans-serif;
 }
