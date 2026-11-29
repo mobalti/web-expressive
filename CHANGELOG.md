@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0
+
+- Replaced the dual `schemes/` and `schemes/alpha/` collections with a single unified collection of 49 light and dark color schemes directly under `schemes/`.
+- Standardized color scheme naming to 12 hue families (`fuchsia`, `pink`, `red`, `orange`, `yellow`, `chartreuse`, `green`, `teal`, `cyan`, `blue`, `indigo`, `purple`) across four variants (`-neutral`, `-soft`, `-bright`, `-bold`), plus `monochromatic`.
+- Updated the scheme explorer tool to showcase the unified collection.
+- Replaced Vite with a Node.js and esbuild build pipeline.
+
+Upgrade note: Replace any `schemes/alpha/` or previous scheme imports with the unified `schemes/[color]-[variant].css` paths (for example, `schemes/fuchsia-soft.css`) or `schemes/monochromatic.css`.
+
 ## 1.1.2
 
 - Migrated system measurement spacing (`--sys-measurement-space-*`) and shape corner tokens (`--sys-shape-corner-*`) from `rem` to `px` to align with Material Design 3 accessibility specifications.
