@@ -1,0 +1,56 @@
+/* Source: #9fcede */
+
+@layer design-system.tokens {
+  html,
+  [data-theme="cyan-bright"] {
+    --sys-color-primary: light-dark(#006479, #74e0ff);
+    --sys-color-surface-tint: light-dark(#006479, #74e0ff);
+    --sys-color-on-primary: light-dark(#e0f6ff, #004e5f);
+    --sys-color-primary-container: light-dark(#00d5fe, #00d5fe);
+    --sys-color-on-primary-container: light-dark(#004553, #004553);
+    --sys-color-secondary: light-dark(#006381, #04c4fd);
+    --sys-color-on-secondary: light-dark(#e5f5ff, #00394d);
+    --sys-color-secondary-container: light-dark(#92dbff, #006685);
+    --sys-color-on-secondary-container: light-dark(#004e66, #f0f9ff);
+    --sys-color-tertiary: light-dark(#2756b7, #88a9ff);
+    --sys-color-on-tertiary: light-dark(#f1f2ff, #002869);
+    --sys-color-tertiary-container: light-dark(#90afff, #729aff);
+    --sys-color-on-tertiary-container: light-dark(#002c72, #001d50);
+    --sys-color-error: light-dark(#b3261e, #f2b8b5);
+    --sys-color-on-error: light-dark(#ffffff, #601410);
+    --sys-color-error-container: light-dark(#f9dedc, #8c1d18);
+    --sys-color-on-error-container: light-dark(#410e0b, #f9dedc);
+    --sys-color-background: light-dark(#eef8ff, #001018);
+    --sys-color-on-background: light-dark(#003344, #c6ebff);
+    --sys-color-surface: light-dark(#eef8ff, #001018);
+    --sys-color-on-surface: light-dark(#003344, #c6ebff);
+    --sys-color-surface-variant: light-dark(#b1e4ff, #002938);
+    --sys-color-on-surface-variant: light-dark(#326176, #83b1c9);
+    --sys-color-outline: light-dark(#4f7d93, #4d7b91);
+    --sys-color-outline-variant: light-dark(#85b3cb, #1b4d62);
+    --sys-color-shadow: light-dark(#000000, #000000);
+    --sys-color-scrim: light-dark(#000000, #000000);
+    --sys-color-inverse-surface: light-dark(#001018, #eef8ff);
+    --sys-color-inverse-on-surface: light-dark(#c6ebff, #003344);
+    --sys-color-inverse-primary: light-dark(#74e0ff, #006479);
+    --sys-color-primary-fixed: light-dark(#00d5fe, #00d5fe);
+    --sys-color-on-primary-fixed: light-dark(#002f39, #002f39);
+    --sys-color-primary-fixed-dim: light-dark(#00c6ed, #00c6ed);
+    --sys-color-on-primary-fixed-variant: light-dark(#004e5f, #004e5f);
+    --sys-color-secondary-fixed: light-dark(#92dbff, #92dbff);
+    --sys-color-on-secondary-fixed: light-dark(#00394c, #00394c);
+    --sys-color-secondary-fixed-dim: light-dark(#62d0ff, #62d0ff);
+    --sys-color-on-secondary-fixed-variant: light-dark(#005773, #005773);
+    --sys-color-tertiary-fixed: light-dark(#90afff, #90afff);
+    --sys-color-on-tertiary-fixed: light-dark(#00153f, #00153f);
+    --sys-color-tertiary-fixed-dim: light-dark(#7ba0ff, #7ba0ff);
+    --sys-color-on-tertiary-fixed-variant: light-dark(#003484, #003484);
+    --sys-color-surface-dim: light-dark(#9addff, #001018);
+    --sys-color-surface-bright: light-dark(#eef8ff, #003041);
+    --sys-color-surface-container-lowest: light-dark(#ffffff, #000000);
+    --sys-color-surface-container-low: light-dark(#e1f4ff, #00161f);
+    --sys-color-surface-container: light-dark(#cdedff, #001c28);
+    --sys-color-surface-container-high: light-dark(#bfe9ff, #002330);
+    --sys-color-surface-container-highest: light-dark(#b1e4ff, #002938);
+  }
+}

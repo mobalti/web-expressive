@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en" data-theme="berry-tonal">
+<html lang="en" data-theme="monochromatic">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Web Expressive scheme - Standard collection</title>
+    <title>Web Expressive scheme explorer</title>
     <meta
       name="description"
-      content="Explore Web Expressive's standard color schemes, preview light and dark modes, and get CDN or npm import snippets for your project."
+      content="Explore Web Expressive's color schemes, preview light and dark modes, and get CDN or npm import snippets for your project."
     />
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
 
@@ -30,57 +30,56 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/components/extended-fab.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/components/icon-button.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/components/connected-button-group.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/monochromatic.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/pink-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/pink-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/pink-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/pink-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/red-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/red-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/red-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/red-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/orange-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/orange-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/orange-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/orange-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/yellow-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/yellow-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/yellow-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/yellow-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/chartreuse-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/chartreuse-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/chartreuse-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/chartreuse-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/green-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/green-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/green-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/green-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/teal-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/teal-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/teal-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/teal-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/cyan-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/cyan-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/cyan-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/cyan-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/indigo-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/indigo-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/indigo-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/indigo-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/purple-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/purple-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/purple-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/purple-bold.css" />
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/berry-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/berry-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/berry-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/berry-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/sun-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/sun-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/sun-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/sun-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/porcelain-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/porcelain-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/porcelain-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/porcelain-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/forest-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/forest-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/forest-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/forest-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/carbon-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/carbon-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/carbon-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/carbon-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/aqua-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/aqua-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/aqua-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/aqua-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/classic-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/classic-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/classic-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/classic-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/fuchsia-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/fuchsia-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/fuchsia-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/fuchsia-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/paper-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/paper-neutral.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/paper-vibrant.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/paper-expressive.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/monochrome.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/baseline.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/red.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/orange.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/yellow.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/green.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/blue.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/indigo.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/violet.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/yellow-red.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/green-orange.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/blue-green.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/light-purple-blue.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/pink-indigo.css" />
 
     <style>
       @media (prefers-reduced-motion: no-preference) {
@@ -108,7 +107,7 @@
           display: grid;
 
           @media (width >=840px) {
-            grid-template-columns: 413px 1fr;
+            grid-template-columns: 390px 1fr;
           }
         }
 
@@ -610,255 +609,206 @@
       <form class="form" data-theme-form>
         <fieldset class="fieldset">
           <legend class="legend">
-            <h1 class="headline">Web Expressive schemes</h1>
-            <p>Standard collection:</p>
+            <h1 class="headline">Web Expressive color schemes</h1>
+            <p>Choose one:</p>
           </legend>
 
           <div class="scheme-picker">
-            <!-- Berry -->
             <div class="toggle-button">
-              <input class="input" checked type="radio" name="scheme" id="berry-tonal" value="berry-tonal" />
-              <label class="label" for="berry-tonal"><span class="icon" aria-hidden="true">palette</span> Berry tonal</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="berry-neutral" value="berry-neutral" />
-              <label class="label" for="berry-neutral"><span class="icon" aria-hidden="true">palette</span> Berry neutral</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="berry-vibrant" value="berry-vibrant" />
-              <label class="label" for="berry-vibrant"><span class="icon" aria-hidden="true">palette</span> Berry vibrant</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="berry-expressive" value="berry-expressive" />
-              <label class="label" for="berry-expressive"><span class="icon" aria-hidden="true">palette</span> Berry expressive</label>
-            </div>
-
-            <!-- Sun -->
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="sun-tonal" value="sun-tonal" />
-              <label class="label" for="sun-tonal"><span class="icon" aria-hidden="true">palette</span> Sun tonal</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="sun-neutral" value="sun-neutral" />
-              <label class="label" for="sun-neutral"><span class="icon" aria-hidden="true">palette</span> Sun neutral</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="sun-vibrant" value="sun-vibrant" />
-              <label class="label" for="sun-vibrant"><span class="icon" aria-hidden="true">palette</span> Sun vibrant</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="sun-expressive" value="sun-expressive" />
-              <label class="label" for="sun-expressive"><span class="icon" aria-hidden="true">palette</span> Sun expressive</label>
-            </div>
-
-            <!-- Porcelain -->
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="porcelain-tonal" value="porcelain-tonal" />
-              <label class="label" for="porcelain-tonal"><span class="icon" aria-hidden="true">palette</span> Porcelain tonal</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="porcelain-neutral" value="porcelain-neutral" />
-              <label class="label" for="porcelain-neutral"><span class="icon" aria-hidden="true">palette</span> Porcelain neutral</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="porcelain-vibrant" value="porcelain-vibrant" />
-              <label class="label" for="porcelain-vibrant"><span class="icon" aria-hidden="true">palette</span> Porcelain vibrant</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="porcelain-expressive" value="porcelain-expressive" />
-              <label class="label" for="porcelain-expressive"><span class="icon" aria-hidden="true">palette</span> Porcelain expressive</label>
-            </div>
-
-            <!-- Forest -->
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="forest-tonal" value="forest-tonal" />
-              <label class="label" for="forest-tonal"><span class="icon" aria-hidden="true">palette</span> Forest tonal</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="forest-neutral" value="forest-neutral" />
-              <label class="label" for="forest-neutral"><span class="icon" aria-hidden="true">palette</span> Forest neutral</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="forest-vibrant" value="forest-vibrant" />
-              <label class="label" for="forest-vibrant"><span class="icon" aria-hidden="true">palette</span> Forest vibrant</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="forest-expressive" value="forest-expressive" />
-              <label class="label" for="forest-expressive"><span class="icon" aria-hidden="true">palette</span> Forest expressive</label>
-            </div>
-
-            <!-- Carbon -->
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="carbon-tonal" value="carbon-tonal" />
-              <label class="label" for="carbon-tonal"><span class="icon" aria-hidden="true">palette</span> Carbon tonal</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="carbon-neutral" value="carbon-neutral" />
-              <label class="label" for="carbon-neutral"><span class="icon" aria-hidden="true">palette</span> Carbon neutral</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="carbon-vibrant" value="carbon-vibrant" />
-              <label class="label" for="carbon-vibrant"><span class="icon" aria-hidden="true">palette</span> Carbon vibrant</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="carbon-expressive" value="carbon-expressive" />
-              <label class="label" for="carbon-expressive"><span class="icon" aria-hidden="true">palette</span> Carbon expressive</label>
-            </div>
-
-            <!-- Aqua -->
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="aqua-tonal" value="aqua-tonal" />
-              <label class="label" for="aqua-tonal"><span class="icon" aria-hidden="true">palette</span> Aqua tonal</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="aqua-neutral" value="aqua-neutral" />
-              <label class="label" for="aqua-neutral"><span class="icon" aria-hidden="true">palette</span> Aqua neutral</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="aqua-vibrant" value="aqua-vibrant" />
-              <label class="label" for="aqua-vibrant"><span class="icon" aria-hidden="true">palette</span> Aqua vibrant</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="aqua-expressive" value="aqua-expressive" />
-              <label class="label" for="aqua-expressive"><span class="icon" aria-hidden="true">palette</span> Aqua expressive</label>
-            </div>
-
-            <!-- Classic -->
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="classic-tonal" value="classic-tonal" />
-              <label class="label" for="classic-tonal"><span class="icon" aria-hidden="true">palette</span> Classic tonal</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="classic-neutral" value="classic-neutral" />
-              <label class="label" for="classic-neutral"><span class="icon" aria-hidden="true">palette</span> Classic neutral</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="classic-vibrant" value="classic-vibrant" />
-              <label class="label" for="classic-vibrant"><span class="icon" aria-hidden="true">palette</span> Classic vibrant</label>
-            </div>
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="classic-expressive" value="classic-expressive" />
-              <label class="label" for="classic-expressive"><span class="icon" aria-hidden="true">palette</span> Classic expressive</label>
-            </div>
-
-            <!-- Fuchsia -->
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="fuchsia-tonal" value="fuchsia-tonal" />
-              <label class="label" for="fuchsia-tonal"><span class="icon" aria-hidden="true">palette</span> Fuchsia tonal</label>
+              <input class="input" checked type="radio" name="scheme" id="monochromatic" value="monochromatic" />
+              <label class="label" for="monochromatic"><span class="icon" aria-hidden="true">palette</span> Monochromatic</label>
             </div>
             <div class="toggle-button">
               <input class="input" type="radio" name="scheme" id="fuchsia-neutral" value="fuchsia-neutral" />
-              <label class="label" for="fuchsia-neutral"><span class="icon" aria-hidden="true">palette</span> Fuchsia neutral</label>
+              <label class="label" for="fuchsia-neutral"><span class="icon" aria-hidden="true">palette</span> Fuchsia Neutral</label>
             </div>
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="fuchsia-vibrant" value="fuchsia-vibrant" />
-              <label class="label" for="fuchsia-vibrant"><span class="icon" aria-hidden="true">palette</span> Fuchsia vibrant</label>
+              <input class="input" type="radio" name="scheme" id="fuchsia-soft" value="fuchsia-soft" />
+              <label class="label" for="fuchsia-soft"><span class="icon" aria-hidden="true">palette</span> Fuchsia Soft</label>
             </div>
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="fuchsia-expressive" value="fuchsia-expressive" />
-              <label class="label" for="fuchsia-expressive"><span class="icon" aria-hidden="true">palette</span> Fuchsia expressive</label>
-            </div>
-
-            <!-- Paper -->
-            <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="paper-tonal" value="paper-tonal" />
-              <label class="label" for="paper-tonal"><span class="icon" aria-hidden="true">palette</span> Paper tonal</label>
+              <input class="input" type="radio" name="scheme" id="fuchsia-bright" value="fuchsia-bright" />
+              <label class="label" for="fuchsia-bright"><span class="icon" aria-hidden="true">palette</span> Fuchsia Bright</label>
             </div>
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="paper-neutral" value="paper-neutral" />
-              <label class="label" for="paper-neutral"><span class="icon" aria-hidden="true">palette</span> Paper neutral</label>
+              <input class="input" type="radio" name="scheme" id="fuchsia-bold" value="fuchsia-bold" />
+              <label class="label" for="fuchsia-bold"><span class="icon" aria-hidden="true">palette</span> Fuchsia Bold</label>
             </div>
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="paper-vibrant" value="paper-vibrant" />
-              <label class="label" for="paper-vibrant"><span class="icon" aria-hidden="true">palette</span> Paper vibrant</label>
+              <input class="input" type="radio" name="scheme" id="pink-neutral" value="pink-neutral" />
+              <label class="label" for="pink-neutral"><span class="icon" aria-hidden="true">palette</span> Pink Neutral</label>
             </div>
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="paper-expressive" value="paper-expressive" />
-              <label class="label" for="paper-expressive"><span class="icon" aria-hidden="true">palette</span> Paper expressive</label>
+              <input class="input" type="radio" name="scheme" id="pink-soft" value="pink-soft" />
+              <label class="label" for="pink-soft"><span class="icon" aria-hidden="true">palette</span> Pink Soft</label>
             </div>
-
-            <!-- Monochrome -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="monochrome" value="monochrome" />
-              <label class="label" for="monochrome"><span class="icon" aria-hidden="true">palette</span> Monochrome</label>
+              <input class="input" type="radio" name="scheme" id="pink-bright" value="pink-bright" />
+              <label class="label" for="pink-bright"><span class="icon" aria-hidden="true">palette</span> Pink Bright</label>
             </div>
-
-            <!-- Baseline -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="baseline" value="baseline" />
-              <label class="label" for="baseline"><span class="icon" aria-hidden="true">palette</span> Baseline</label>
+              <input class="input" type="radio" name="scheme" id="pink-bold" value="pink-bold" />
+              <label class="label" for="pink-bold"><span class="icon" aria-hidden="true">palette</span> Pink Bold</label>
             </div>
-
-            <!-- Red -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="red" value="red" />
-              <label class="label" for="red"><span class="icon" aria-hidden="true">palette</span> Red</label>
+              <input class="input" type="radio" name="scheme" id="red-neutral" value="red-neutral" />
+              <label class="label" for="red-neutral"><span class="icon" aria-hidden="true">palette</span> Red Neutral</label>
             </div>
-
-            <!-- Orange -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="orange" value="orange" />
-              <label class="label" for="orange"><span class="icon" aria-hidden="true">palette</span> Orange</label>
+              <input class="input" type="radio" name="scheme" id="red-soft" value="red-soft" />
+              <label class="label" for="red-soft"><span class="icon" aria-hidden="true">palette</span> Red Soft</label>
             </div>
-
-            <!-- Yellow -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="yellow" value="yellow" />
-              <label class="label" for="yellow"><span class="icon" aria-hidden="true">palette</span> Yellow</label>
+              <input class="input" type="radio" name="scheme" id="red-bright" value="red-bright" />
+              <label class="label" for="red-bright"><span class="icon" aria-hidden="true">palette</span> Red Bright</label>
             </div>
-
-            <!-- Green -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="green" value="green" />
-              <label class="label" for="green"><span class="icon" aria-hidden="true">palette</span> Green</label>
+              <input class="input" type="radio" name="scheme" id="red-bold" value="red-bold" />
+              <label class="label" for="red-bold"><span class="icon" aria-hidden="true">palette</span> Red Bold</label>
             </div>
-
-            <!-- Blue -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="blue" value="blue" />
-              <label class="label" for="blue"><span class="icon" aria-hidden="true">palette</span> Blue</label>
+              <input class="input" type="radio" name="scheme" id="orange-neutral" value="orange-neutral" />
+              <label class="label" for="orange-neutral"><span class="icon" aria-hidden="true">palette</span> Orange Neutral</label>
             </div>
-
-            <!-- Indigo -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="indigo" value="indigo" />
-              <label class="label" for="indigo"><span class="icon" aria-hidden="true">palette</span> Indigo</label>
+              <input class="input" type="radio" name="scheme" id="orange-soft" value="orange-soft" />
+              <label class="label" for="orange-soft"><span class="icon" aria-hidden="true">palette</span> Orange Soft</label>
             </div>
-
-            <!-- Violet -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="violet" value="violet" />
-              <label class="label" for="violet"><span class="icon" aria-hidden="true">palette</span> Violet</label>
+              <input class="input" type="radio" name="scheme" id="orange-bright" value="orange-bright" />
+              <label class="label" for="orange-bright"><span class="icon" aria-hidden="true">palette</span> Orange Bright</label>
             </div>
-
-            <!-- Yellow Red -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="yellow-red" value="yellow-red" />
-              <label class="label" for="yellow-red"><span class="icon" aria-hidden="true">palette</span> Yellow and red</label>
+              <input class="input" type="radio" name="scheme" id="orange-bold" value="orange-bold" />
+              <label class="label" for="orange-bold"><span class="icon" aria-hidden="true">palette</span> Orange Bold</label>
             </div>
-
-            <!-- Green orange -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="green-orange" value="green-orange" />
-              <label class="label" for="green-orange"><span class="icon" aria-hidden="true">palette</span> Green and orange</label>
+              <input class="input" type="radio" name="scheme" id="yellow-neutral" value="yellow-neutral" />
+              <label class="label" for="yellow-neutral"><span class="icon" aria-hidden="true">palette</span> Yellow Neutral</label>
             </div>
-
-            <!-- Blue Green -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="blue-green" value="blue-green" />
-              <label class="label" for="blue-green"><span class="icon" aria-hidden="true">palette</span> Blue and green</label>
+              <input class="input" type="radio" name="scheme" id="yellow-soft" value="yellow-soft" />
+              <label class="label" for="yellow-soft"><span class="icon" aria-hidden="true">palette</span> Yellow Soft</label>
             </div>
-
-            <!-- Light Purple Blue -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="light-purple-blue" value="light-purple-blue" />
-              <label class="label" for="light-purple-blue"><span class="icon" aria-hidden="true">palette</span> Light purple and blue</label>
+              <input class="input" type="radio" name="scheme" id="yellow-bright" value="yellow-bright" />
+              <label class="label" for="yellow-bright"><span class="icon" aria-hidden="true">palette</span> Yellow Bright</label>
             </div>
-
-            <!-- Pink Indigo -->
             <div class="toggle-button">
-              <input class="input" type="radio" name="scheme" id="pink-indigo" value="pink-indigo" />
-              <label class="label" for="pink-indigo"><span class="icon" aria-hidden="true">palette</span> Pink and indigo</label>
+              <input class="input" type="radio" name="scheme" id="yellow-bold" value="yellow-bold" />
+              <label class="label" for="yellow-bold"><span class="icon" aria-hidden="true">palette</span> Yellow Bold</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="chartreuse-neutral" value="chartreuse-neutral" />
+              <label class="label" for="chartreuse-neutral"><span class="icon" aria-hidden="true">palette</span> Chartreuse Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="chartreuse-soft" value="chartreuse-soft" />
+              <label class="label" for="chartreuse-soft"><span class="icon" aria-hidden="true">palette</span> Chartreuse Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="chartreuse-bright" value="chartreuse-bright" />
+              <label class="label" for="chartreuse-bright"><span class="icon" aria-hidden="true">palette</span> Chartreuse Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="chartreuse-bold" value="chartreuse-bold" />
+              <label class="label" for="chartreuse-bold"><span class="icon" aria-hidden="true">palette</span> Chartreuse Bold</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="green-neutral" value="green-neutral" />
+              <label class="label" for="green-neutral"><span class="icon" aria-hidden="true">palette</span> Green Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="green-soft" value="green-soft" />
+              <label class="label" for="green-soft"><span class="icon" aria-hidden="true">palette</span> Green Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="green-bright" value="green-bright" />
+              <label class="label" for="green-bright"><span class="icon" aria-hidden="true">palette</span> Green Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="green-bold" value="green-bold" />
+              <label class="label" for="green-bold"><span class="icon" aria-hidden="true">palette</span> Green Bold</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="teal-neutral" value="teal-neutral" />
+              <label class="label" for="teal-neutral"><span class="icon" aria-hidden="true">palette</span> Teal Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="teal-soft" value="teal-soft" />
+              <label class="label" for="teal-soft"><span class="icon" aria-hidden="true">palette</span> Teal Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="teal-bright" value="teal-bright" />
+              <label class="label" for="teal-bright"><span class="icon" aria-hidden="true">palette</span> Teal Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="teal-bold" value="teal-bold" />
+              <label class="label" for="teal-bold"><span class="icon" aria-hidden="true">palette</span> Teal Bold</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="cyan-neutral" value="cyan-neutral" />
+              <label class="label" for="cyan-neutral"><span class="icon" aria-hidden="true">palette</span> Cyan Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="cyan-soft" value="cyan-soft" />
+              <label class="label" for="cyan-soft"><span class="icon" aria-hidden="true">palette</span> Cyan Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="cyan-bright" value="cyan-bright" />
+              <label class="label" for="cyan-bright"><span class="icon" aria-hidden="true">palette</span> Cyan Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="cyan-bold" value="cyan-bold" />
+              <label class="label" for="cyan-bold"><span class="icon" aria-hidden="true">palette</span> Cyan Bold</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="blue-neutral" value="blue-neutral" />
+              <label class="label" for="blue-neutral"><span class="icon" aria-hidden="true">palette</span> Blue Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="blue-soft" value="blue-soft" />
+              <label class="label" for="blue-soft"><span class="icon" aria-hidden="true">palette</span> Blue Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="blue-bright" value="blue-bright" />
+              <label class="label" for="blue-bright"><span class="icon" aria-hidden="true">palette</span> Blue Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="blue-bold" value="blue-bold" />
+              <label class="label" for="blue-bold"><span class="icon" aria-hidden="true">palette</span> Blue Bold</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="indigo-neutral" value="indigo-neutral" />
+              <label class="label" for="indigo-neutral"><span class="icon" aria-hidden="true">palette</span> Indigo Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="indigo-soft" value="indigo-soft" />
+              <label class="label" for="indigo-soft"><span class="icon" aria-hidden="true">palette</span> Indigo Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="indigo-bright" value="indigo-bright" />
+              <label class="label" for="indigo-bright"><span class="icon" aria-hidden="true">palette</span> Indigo Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="indigo-bold" value="indigo-bold" />
+              <label class="label" for="indigo-bold"><span class="icon" aria-hidden="true">palette</span> Indigo Bold</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="purple-neutral" value="purple-neutral" />
+              <label class="label" for="purple-neutral"><span class="icon" aria-hidden="true">palette</span> Purple Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="purple-soft" value="purple-soft" />
+              <label class="label" for="purple-soft"><span class="icon" aria-hidden="true">palette</span> Purple Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="purple-bright" value="purple-bright" />
+              <label class="label" for="purple-bright"><span class="icon" aria-hidden="true">palette</span> Purple Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="purple-bold" value="purple-bold" />
+              <label class="label" for="purple-bold"><span class="icon" aria-hidden="true">palette</span> Purple Bold</label>
             </div>
           </div>
         </fieldset>
@@ -905,10 +855,10 @@
 
                 <pre
                   class="pre pre-link"
-                ><code class="code">&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/<span data-dynamic-scheme>berry-tonal</span>.css" /&gt;</code></pre>
+                ><code class="code">&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/<span data-dynamic-scheme>monochromatic</span>.css" /&gt;</code></pre>
 
                 <pre class="pre pre-import"><code class="code">&lt;style&gt;
-@import url('https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/<span data-dynamic-scheme>berry-tonal</span>.css');
+@import url('https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/<span data-dynamic-scheme>monochromatic</span>.css');
 &lt;/style&gt;</code></pre>
 
                 <p class="supporting-text">Example usage</p>
@@ -921,7 +871,7 @@
                 <pre class="pre"><code class="code">npm install web-expressive</code></pre>
 
                 <p class="supporting-text">Import the scheme into your global stylesheet</p>
-                <pre class="pre"><code class="code">@import "web-expressive/schemes/<span data-dynamic-scheme>berry-tonal</span>.css";</code></pre>
+                <pre class="pre"><code class="code">@import "web-expressive/schemes/<span data-dynamic-scheme>monochromatic</span>.css";</code></pre>
 
                 <div class="dialog-footer">
                   <a class="link" href="https://mobalti.github.io/web-expressive/">Learn more about Web Expressive</a>

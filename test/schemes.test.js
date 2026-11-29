@@ -65,7 +65,7 @@ test('Schemes match structural constraints', () => {
     const uncommentedContent = content.replace(/\/\*[\s\S]*?\*\//g, '');
     const filename = path.basename(file, '.css');
 
-    if (filename !== 'monochrome') {
+    if (filename !== 'monochromatic') {
       assert.match(
         content,
         /^\/\*\s*Source:\s*(?:#[0-9A-Fa-f]{6}|\[(?:\s*#[0-9A-Fa-f]{6}\s*)(?:,\s*#[0-9A-Fa-f]{6}\s*)*\])\s*\*\//,
