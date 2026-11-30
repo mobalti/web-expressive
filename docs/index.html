@@ -38,11 +38,11 @@
       href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap"
     />
     <link rel="stylesheet" href="assets/css/docs.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/core.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/alpha/classic-tonal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/components/extended-fab.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/components/button.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/shapes/clip-tokens.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/core.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/extended-fab.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/button.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/shapes/clip-tokens.css" />
 
     <style>
       @media (prefers-reduced-motion: no-preference) {
@@ -165,13 +165,13 @@
     &lt;link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400..700&amp;display=swap" /&gt;
 
     &lt;!-- 2. Core (reset + tokens) --&gt;
-    &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/core.css" /&gt;
+    &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/core.css" /&gt;
 
     &lt;!-- 3. A color scheme --&gt;
-    &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/alpha/fuchsia-tonal.css" /&gt;
+    &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-soft.css" /&gt;
 
     &lt;!-- 4. Components (as needed) --&gt;
-    &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/components/button.css" /&gt;
+    &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/button.css" /&gt;
 
     &lt;style&gt;
       html {
@@ -189,7 +189,7 @@
 &lt;/html&gt;
 </code></pre>
           <figcaption>
-            A buildless starter loading Web Expressive from a CDN with Roboto Flex, the Fuchsia Tonal color scheme, and a tonal button.
+            A buildless starter loading Web Expressive from a CDN with Roboto Flex, the Fuchsia Soft color scheme, and a tonal button.
           </figcaption>
         </figure>
 
@@ -209,8 +209,8 @@
 </code></pre>
         <p>Import the required stylesheets into your global CSS:</p>
         <pre><code class="language-css">@import "web-expressive/core.css";
-@import "web-expressive/schemes/alpha/fuchsia-tonal.css"; /* Replace with any of the available schemes. */
-@import "web-expressive/components/button.css";         /* Optional: import only the components you use. */
+@import "web-expressive/schemes/fuchsia-soft.css"; /* Replace with any of the available schemes. */
+@import "web-expressive/components/button.css";     /* Optional: import only the components you use. */
 </code></pre>
 
         <h3 id="modular-imports">
@@ -244,7 +244,7 @@
               </tr>
               <tr>
                 <td><strong>Scheme</strong></td>
-                <td><code>schemes/[collection]/[scheme].css</code></td>
+                <td><code>schemes/[scheme].css</code></td>
                 <td>Required</td>
                 <td>Color roles for light and dark modes. Single scheme recommended.</td>
               </tr>
@@ -268,22 +268,22 @@
 
         <p><strong>Via CDN:</strong> Embed the stylesheets in your HTML <code>&lt;head&gt;</code>:</p>
         <pre><code class="language-html">&lt;!-- Required: core and one color scheme --&gt;
-&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/core.css" /&gt;
-&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/alpha/fuchsia-tonal.css" /&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/core.css" /&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-soft.css" /&gt;
 
 &lt;!-- Optional: components used on this page --&gt;
-&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/components/button.css" /&gt;
-&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/components/icon-button.css" /&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/button.css" /&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/icon-button.css" /&gt;
 
 &lt;!-- Optional: shape tokens for clip-path or mask-image --&gt;
-&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/shapes/clip-tokens.css" /&gt;
-&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/shapes/mask-tokens.css" /&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/shapes/clip-tokens.css" /&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/shapes/mask-tokens.css" /&gt;
 </code></pre>
 
         <p><strong>Via npm:</strong> Import the necessary modules at the top of your CSS build entry file.</p>
         <pre><code class="language-css">/* Required: core and one color scheme */
 @import "web-expressive/core.css";
-@import "web-expressive/schemes/alpha/fuchsia-tonal.css";
+@import "web-expressive/schemes/fuchsia-soft.css";
 
 /* Optional: components used on this page */
 @import "web-expressive/components/button.css";
@@ -379,87 +379,48 @@
         <p>
           <a href="https://m3.material.io/styles/color/roles">A color scheme</a> is a group of colors assigned to semantic roles, which are then
           mapped to UI elements. Web Expressive represents these roles as CSS custom properties with built-in support for light and dark modes through
-          the native CSS light-dark() function.
-          <a href="https://github.com/mobalti/web-expressive/blob/main/lib/schemes/alpha/carbon-tonal.css">See a color scheme stylesheet example</a>.
+          the native CSS <code>light-dark()</code> function.
+          <a href="https://github.com/mobalti/web-expressive/blob/main/lib/schemes/fuchsia-soft.css">See a color scheme stylesheet example</a>.
         </p>
         <p>
-          Web Expressive provides two parallel collections with identical filenames and CSS variable names. Switch between them anytime by adding or
-          removing <code>alpha/</code> in your import path.
+          Web Expressive provides a single unified collection of <strong>49 curated color schemes</strong> under <code>schemes/[scheme].css</code>,
+          spanning 12 hue families with four expressive intensity variants each, plus a pure neutral monochromatic palette.
         </p>
-        <div class="table-wrapper">
-          <table>
-            <thead>
-              <tr>
-                <th>Collection</th>
-                <th>Import Path</th>
-                <th>Based On</th>
-                <th>Visual Explorer</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Alpha</strong> (Default)</td>
-                <td><code>schemes/alpha/[scheme].css</code></td>
-                <td>Newer Android releases featuring richer, juicier color generation.</td>
-                <td><a href="../tools/schemes/alpha/index.html">Alpha Explorer</a></td>
-              </tr>
-              <tr>
-                <td><strong>Standard</strong></td>
-                <td><code>schemes/[scheme].css</code></td>
-                <td>Official Material Design 3 guidelines and Figma toolkit.</td>
-                <td><a href="../tools/schemes/index.html">Standard Explorer</a></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <ul>
-          <li>
-            <strong>Path Parity</strong>: Both collections share identical filenames and variable names. Swapping between them requires only toggling
-            <code>alpha/</code> in the stylesheet path.
-          </li>
-          <li>
-            <strong>Collection Differences:</strong> The collections differ in their variant families and baseline scheme. Single-color, dual-color,
-            and monochrome schemes are identical across both collections.
-          </li>
-          <li><strong>Regular Updates</strong>: Both collections are regularly updated.</li>
-        </ul>
 
         <p>
-          Preview all 50+ schemes live, test light and dark modes, and grab your import snippet instantly using the
-          <a href="../tools/schemes/alpha/index.html">Alpha Schemes Explorer</a> or the
-          <a href="../tools/schemes/index.html">Standard Schemes Explorer</a>.
+          Preview all 49 schemes live, test light and dark modes, and grab your import snippet instantly using the
+          <a href="../tools/schemes/index.html">Schemes Explorer</a>.
         </p>
 
         <p><strong>CDN Import Example</strong></p>
-        <pre><code class="language-html">&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.1.2/dist/schemes/alpha/fuchsia-tonal.css" /&gt;
+        <pre><code class="language-html">&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-soft.css" /&gt;
 </code></pre>
         <p><strong>npm Import Example</strong></p>
-        <pre><code class="language-css">@import "web-expressive/schemes/alpha/fuchsia-tonal.css";
+        <pre><code class="language-css">@import "web-expressive/schemes/fuchsia-soft.css";
 </code></pre>
 
         <p><strong>The Four Variant Flavors</strong></p>
         <ul>
           <li>
-            <strong><code>-tonal</code> (Recommended Default)</strong>: Balanced contrast, versatile surfaces, and consistent branding across light
-            and dark modes.
+            <strong><code>-soft</code> (Recommended Default)</strong>: Balanced contrast, versatile surfaces, and consistent branding across light and
+            dark modes.
           </li>
           <li>
             <strong><code>-neutral</code></strong
             >: Subtle, understated surface tinting ideal for productivity tools and content-heavy layouts.
           </li>
           <li>
-            <strong><code>-vibrant</code></strong
+            <strong><code>-bright</code></strong
             >: High-chroma accents with energetic contrast for dynamic, high-engagement experiences.
           </li>
           <li>
-            <strong><code>-expressive</code></strong
-            >: Bold color pairings and heightened chromatic contrast for memorable visual hierarchy.
+            <strong><code>-bold</code></strong
+            >: Vivid color pairings and heightened chromatic contrast for memorable visual hierarchy.
           </li>
         </ul>
 
-        <h4>Variant Families (50+ Palettes)</h4>
-        <p>Each family is derived from a key source color and provides all four tonal variants:</p>
+        <h4>Color Families (48 Schemes)</h4>
+        <p>Each hue family provides all four expressive intensity variants:</p>
 
         <div class="table-wrapper">
           <table>
@@ -471,151 +432,84 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>Aqua</strong></td>
-                <td>
-                  <code>aqua-tonal.css</code>, <code>aqua-neutral.css</code>, <code>aqua-vibrant.css</code>,
-                  <code>aqua-expressive.css</code>
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Berry</strong></td>
-                <td>
-                  <code>berry-tonal.css</code>, <code>berry-neutral.css</code>, <code>berry-vibrant.css</code>,
-                  <code>berry-expressive.css</code>
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Carbon</strong></td>
-                <td>
-                  <code>carbon-tonal.css</code>, <code>carbon-neutral.css</code>, <code>carbon-vibrant.css</code>,
-                  <code>carbon-expressive.css</code>
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Classic</strong></td>
-                <td>
-                  <code>classic-tonal.css</code>, <code>classic-neutral.css</code>, <code>classic-vibrant.css</code>,
-                  <code>classic-expressive.css</code>
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Forest</strong></td>
-                <td>
-                  <code>forest-tonal.css</code>, <code>forest-neutral.css</code>, <code>forest-vibrant.css</code>,
-                  <code>forest-expressive.css</code>
-                </td>
-              </tr>
-              <tr>
                 <td><strong>Fuchsia</strong></td>
                 <td>
-                  <code>fuchsia-tonal.css</code>, <code>fuchsia-neutral.css</code>, <code>fuchsia-vibrant.css</code>,
-                  <code>fuchsia-expressive.css</code>
+                  <code>fuchsia-neutral.css</code>, <code>fuchsia-soft.css</code>, <code>fuchsia-bright.css</code>,
+                  <code>fuchsia-bold.css</code>
                 </td>
               </tr>
               <tr>
-                <td><strong>Paper</strong></td>
+                <td><strong>Pink</strong></td>
                 <td>
-                  <code>paper-tonal.css</code>, <code>paper-neutral.css</code>, <code>paper-vibrant.css</code>,
-                  <code>paper-expressive.css</code>
+                  <code>pink-neutral.css</code>, <code>pink-soft.css</code>, <code>pink-bright.css</code>, <code>pink-bold.css</code>
                 </td>
-              </tr>
-              <tr>
-                <td><strong>Porcelain</strong></td>
-                <td>
-                  <code>porcelain-tonal.css</code>, <code>porcelain-neutral.css</code>, <code>porcelain-vibrant.css</code>,
-                  <code>porcelain-expressive.css</code>
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Sun</strong></td>
-                <td>
-                  <code>sun-tonal.css</code>, <code>sun-neutral.css</code>, <code>sun-vibrant.css</code>,
-                  <code>sun-expressive.css</code>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h4>Specialized Single-Color Schemes</h4>
-        <p>Single-color schemes feature untinted neutral surfaces (pure white, gray, black) while preserving color across key roles.</p>
-        <div class="table-wrapper">
-          <table>
-            <thead>
-              <tr>
-                <th>Scheme</th>
-                <th>Filename</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Blue</strong></td>
-                <td><code>blue.css</code></td>
-              </tr>
-              <tr>
-                <td><strong>Green</strong></td>
-                <td><code>green.css</code></td>
-              </tr>
-              <tr>
-                <td><strong>Indigo</strong></td>
-                <td><code>indigo.css</code></td>
-              </tr>
-              <tr>
-                <td><strong>Orange</strong></td>
-                <td><code>orange.css</code></td>
               </tr>
               <tr>
                 <td><strong>Red</strong></td>
-                <td><code>red.css</code></td>
+                <td>
+                  <code>red-neutral.css</code>, <code>red-soft.css</code>, <code>red-bright.css</code>, <code>red-bold.css</code>
+                </td>
               </tr>
               <tr>
-                <td><strong>Violet</strong></td>
-                <td><code>violet.css</code></td>
+                <td><strong>Orange</strong></td>
+                <td>
+                  <code>orange-neutral.css</code>, <code>orange-soft.css</code>, <code>orange-bright.css</code>, <code>orange-bold.css</code>
+                </td>
               </tr>
               <tr>
                 <td><strong>Yellow</strong></td>
-                <td><code>yellow.css</code></td>
+                <td>
+                  <code>yellow-neutral.css</code>, <code>yellow-soft.css</code>, <code>yellow-bright.css</code>, <code>yellow-bold.css</code>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Chartreuse</strong></td>
+                <td>
+                  <code>chartreuse-neutral.css</code>, <code>chartreuse-soft.css</code>, <code>chartreuse-bright.css</code>,
+                  <code>chartreuse-bold.css</code>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Green</strong></td>
+                <td>
+                  <code>green-neutral.css</code>, <code>green-soft.css</code>, <code>green-bright.css</code>, <code>green-bold.css</code>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Teal</strong></td>
+                <td>
+                  <code>teal-neutral.css</code>, <code>teal-soft.css</code>, <code>teal-bright.css</code>, <code>teal-bold.css</code>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Cyan</strong></td>
+                <td>
+                  <code>cyan-neutral.css</code>, <code>cyan-soft.css</code>, <code>cyan-bright.css</code>, <code>cyan-bold.css</code>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Blue</strong></td>
+                <td>
+                  <code>blue-neutral.css</code>, <code>blue-soft.css</code>, <code>blue-bright.css</code>, <code>blue-bold.css</code>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Indigo</strong></td>
+                <td>
+                  <code>indigo-neutral.css</code>, <code>indigo-soft.css</code>, <code>indigo-bright.css</code>, <code>indigo-bold.css</code>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Purple</strong></td>
+                <td>
+                  <code>purple-neutral.css</code>, <code>purple-soft.css</code>, <code>purple-bright.css</code>, <code>purple-bold.css</code>
+                </td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <h4>Specialized Dual-Color Schemes</h4>
-        <p>Dual-color schemes combine harmonious dual hues for playful and expressive color combinations between the surfaces and the accents.</p>
-        <div class="table-wrapper">
-          <table>
-            <thead>
-              <tr>
-                <th>Scheme</th>
-                <th>Filename</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Blue and Green</strong></td>
-                <td><code>blue-green.css</code></td>
-              </tr>
-              <tr>
-                <td><strong>Green and Orange</strong></td>
-                <td><code>green-orange.css</code></td>
-              </tr>
-              <tr>
-                <td><strong>Light Purple and Blue</strong></td>
-                <td><code>light-purple-blue.css</code></td>
-              </tr>
-              <tr>
-                <td><strong>Pink and Indigo</strong></td>
-                <td><code>pink-indigo.css</code></td>
-              </tr>
-              <tr>
-                <td><strong>Yellow and Red</strong></td>
-                <td><code>yellow-red.css</code></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h4>Foundational Schemes</h4>
+        <h4>Foundational Scheme</h4>
         <div class="table-wrapper">
           <table>
             <thead>
@@ -627,14 +521,9 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>Baseline</strong></td>
-                <td>Standard Material 3 baseline palette</td>
-                <td><code>baseline.css</code></td>
-              </tr>
-              <tr>
-                <td><strong>Monochrome</strong></td>
+                <td><strong>Monochromatic</strong></td>
                 <td>Pure neutral grayscale palette</td>
-                <td><code>monochrome.css</code></td>
+                <td><code>monochromatic.css</code></td>
               </tr>
             </tbody>
           </table>
@@ -646,7 +535,7 @@
 &lt;button class="button"&gt;Global Primary&lt;/button&gt;
 
 &lt;!-- Scoped secondary scheme on an isolated section --&gt;
-&lt;section data-theme="fuchsia-tonal"&gt;
+&lt;section data-theme="fuchsia-soft"&gt;
   &lt;button class="button tonal"&gt;Scoped Fuchsia Action&lt;/button&gt;
 &lt;/section&gt;
 </code></pre>
@@ -1850,9 +1739,9 @@
           <a class="heading-anchor" href="#spacing">Spacing</a>
         </h3>
         <p>
-          An 18-step spacing scale based on an 8px unit, where <code>--sys-measurement-space-100</code> equals <code>8px</code>. Apply spacing tokens to
-          the margins, padding, and gaps of a component, UI element, or layout. The system can be extended to add more spacing units and patterns as
-          needed.
+          An 18-step spacing scale based on an 8px unit, where <code>--sys-measurement-space-100</code> equals <code>8px</code>. Apply spacing tokens
+          to the margins, padding, and gaps of a component, UI element, or layout. The system can be extended to add more spacing units and patterns
+          as needed.
         </p>
 
         <pre><code class="language-css">.container {
@@ -2941,7 +2830,7 @@
 
         <footer>
           <p class="footer-note">
-            Web Expressive is licensed under the <a href="https://opensource.org/licenses/MIT">MIT license</a>, current version v1.1.2.
+            Web Expressive is licensed under the <a href="https://opensource.org/licenses/MIT">MIT license</a>, current version v1.2.0.
           </p>
         </footer>
       </div>

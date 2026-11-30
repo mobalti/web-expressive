@@ -41,8 +41,8 @@
   },
   "Property: Typeface Generic": {
     "prefix": ["--ref-typeface-generic", "ref-typeface-generic"],
-    "body": ["--ref-typeface-generic: ${1:sans-serif};$0"],
-    "description": "Fallback generic font family appended to font lists. Declare on html or :root. Syntax: <custom-ident>"
+    "body": ["--ref-typeface-generic: ${1|sans-serif,serif,system-ui,monospace,cursive,fantasy,math|};$0"],
+    "description": "Fallback generic font family appended to font lists. Declare on html or :root. Syntax: serif | sans-serif (default) | system-ui | monospace | cursive | fantasy | math"
   },
   "Property: Typeface Symbols": {
     "prefix": ["--ref-typeface-symbols", "ref-typeface-symbols"],
