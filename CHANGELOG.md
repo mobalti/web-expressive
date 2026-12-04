@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2
+
+- Updated the README CDN examples to use version 1.2.2.
+
 ## 1.2.1
 
 - Added amber and emerald color schemes in neutral, soft, bright, and bold variants.
