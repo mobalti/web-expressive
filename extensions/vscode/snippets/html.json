@@ -215,6 +215,26 @@
     "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/orange-bold.css\" />"],
     "description": "Load the orange-bold scheme"
   },
+  "CDN Scheme Amber Neutral": {
+    "prefix": "cdn-scheme-amber-neutral",
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/amber-neutral.css\" />"],
+    "description": "Load the amber-neutral scheme"
+  },
+  "CDN Scheme Amber Soft": {
+    "prefix": "cdn-scheme-amber-soft",
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/amber-soft.css\" />"],
+    "description": "Load the amber-soft scheme"
+  },
+  "CDN Scheme Amber Bright": {
+    "prefix": "cdn-scheme-amber-bright",
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/amber-bright.css\" />"],
+    "description": "Load the amber-bright scheme"
+  },
+  "CDN Scheme Amber Bold": {
+    "prefix": "cdn-scheme-amber-bold",
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/amber-bold.css\" />"],
+    "description": "Load the amber-bold scheme"
+  },
   "CDN Scheme Yellow Neutral": {
     "prefix": "cdn-scheme-yellow-neutral",
     "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/yellow-neutral.css\" />"],
@@ -274,6 +294,26 @@
     "prefix": "cdn-scheme-green-bold",
     "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/green-bold.css\" />"],
     "description": "Load the green-bold scheme"
+  },
+  "CDN Scheme Emerald Neutral": {
+    "prefix": "cdn-scheme-emerald-neutral",
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/emerald-neutral.css\" />"],
+    "description": "Load the emerald-neutral scheme"
+  },
+  "CDN Scheme Emerald Soft": {
+    "prefix": "cdn-scheme-emerald-soft",
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/emerald-soft.css\" />"],
+    "description": "Load the emerald-soft scheme"
+  },
+  "CDN Scheme Emerald Bright": {
+    "prefix": "cdn-scheme-emerald-bright",
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/emerald-bright.css\" />"],
+    "description": "Load the emerald-bright scheme"
+  },
+  "CDN Scheme Emerald Bold": {
+    "prefix": "cdn-scheme-emerald-bold",
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/emerald-bold.css\" />"],
+    "description": "Load the emerald-bold scheme"
   },
   "CDN Scheme Teal Neutral": {
     "prefix": "cdn-scheme-teal-neutral",
