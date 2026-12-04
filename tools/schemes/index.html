@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/extended-fab.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/icon-button.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/connected-button-group.css" />
+    <!-- 3. Color schemes -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/monochromatic.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/fuchsia-neutral.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/fuchsia-soft.css" />
@@ -47,6 +48,10 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/orange-soft.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/orange-bright.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/orange-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/amber-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/amber-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/amber-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/amber-bold.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/yellow-neutral.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/yellow-soft.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/yellow-bright.css" />
@@ -59,6 +64,10 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/green-soft.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/green-bright.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/green-bold.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/emerald-neutral.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/emerald-soft.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/emerald-bright.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/emerald-bold.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/teal-neutral.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/teal-soft.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/teal-bright.css" />
@@ -79,7 +88,6 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/purple-soft.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/purple-bright.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/purple-bold.css" />
-
     <style>
       @media (prefers-reduced-motion: no-preference) {
         @view-transition {
@@ -682,6 +690,22 @@
               <label class="label" for="orange-bold"><span class="icon" aria-hidden="true">palette</span> Orange Bold</label>
             </div>
             <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="amber-neutral" value="amber-neutral" />
+              <label class="label" for="amber-neutral"><span class="icon" aria-hidden="true">palette</span> Amber Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="amber-soft" value="amber-soft" />
+              <label class="label" for="amber-soft"><span class="icon" aria-hidden="true">palette</span> Amber Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="amber-bright" value="amber-bright" />
+              <label class="label" for="amber-bright"><span class="icon" aria-hidden="true">palette</span> Amber Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="amber-bold" value="amber-bold" />
+              <label class="label" for="amber-bold"><span class="icon" aria-hidden="true">palette</span> Amber Bold</label>
+            </div>
+            <div class="toggle-button">
               <input class="input" type="radio" name="scheme" id="yellow-neutral" value="yellow-neutral" />
               <label class="label" for="yellow-neutral"><span class="icon" aria-hidden="true">palette</span> Yellow Neutral</label>
             </div>
@@ -728,6 +752,22 @@
             <div class="toggle-button">
               <input class="input" type="radio" name="scheme" id="green-bold" value="green-bold" />
               <label class="label" for="green-bold"><span class="icon" aria-hidden="true">palette</span> Green Bold</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="emerald-neutral" value="emerald-neutral" />
+              <label class="label" for="emerald-neutral"><span class="icon" aria-hidden="true">palette</span> Emerald Neutral</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="emerald-soft" value="emerald-soft" />
+              <label class="label" for="emerald-soft"><span class="icon" aria-hidden="true">palette</span> Emerald Soft</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="emerald-bright" value="emerald-bright" />
+              <label class="label" for="emerald-bright"><span class="icon" aria-hidden="true">palette</span> Emerald Bright</label>
+            </div>
+            <div class="toggle-button">
+              <input class="input" type="radio" name="scheme" id="emerald-bold" value="emerald-bold" />
+              <label class="label" for="emerald-bold"><span class="icon" aria-hidden="true">palette</span> Emerald Bold</label>
             </div>
             <div class="toggle-button">
               <input class="input" type="radio" name="scheme" id="teal-neutral" value="teal-neutral" />
