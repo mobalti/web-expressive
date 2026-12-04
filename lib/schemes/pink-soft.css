@@ -1,4 +1,4 @@
-/* Source: #f0b7ce */
+/* Source: #af728c */
 
 @layer design-system.tokens {
   html,
@@ -33,10 +33,10 @@
     --sys-color-inverse-surface: light-dark(#120d0f, #fff8f8);
     --sys-color-inverse-on-surface: light-dark(#f5e0e6, #3c2f34);
     --sys-color-inverse-primary: light-dark(#f0b7ce, #864e67);
-    --sys-color-primary-fixed: light-dark(#ffc4dc, #ffc4dc);
-    --sys-color-on-primary-fixed: light-dark(#512a3c, #512a3c);
-    --sys-color-primary-fixed-dim: light-dark(#f0b7ce, #f0b7ce);
-    --sys-color-on-primary-fixed-variant: light-dark(#714559, #714559);
+    --sys-color-primary-fixed: light-dark(#ffb8d5, #ffb8d5);
+    --sys-color-on-primary-fixed: light-dark(#4f2037, #4f2037);
+    --sys-color-primary-fixed-dim: light-dark(#f0abc7, #f0abc7);
+    --sys-color-on-primary-fixed-variant: light-dark(#713c55, #713c55);
     --sys-color-secondary-fixed: light-dark(#fed9e6, #fed9e6);
     --sys-color-on-secondary-fixed: light-dark(#513843, #513843);
     --sys-color-secondary-fixed-dim: light-dark(#efcbd8, #efcbd8);

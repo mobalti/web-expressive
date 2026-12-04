@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { globSync } from "glob";
 
-const EXPECTED_EXPORT_COUNT = 61;
+const EXPECTED_EXPORT_COUNT = 69;
 
 test("CSS exports match strict structural and count constraints", () => {
   const allFiles = globSync("lib/**/*.css", { ignore: "lib/**/_*.css" }).map((p) => p.replace(/\\/g, "/"));

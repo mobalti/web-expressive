@@ -1,4 +1,4 @@
-/* Source: #c5cb92 */
+/* Source: #818948 */
 
 @layer design-system.tokens {
   html,
@@ -33,14 +33,14 @@
     --sys-color-inverse-surface: light-dark(#0e0f08, #fdfee9);
     --sys-color-inverse-on-surface: light-dark(#e6e9c0, #353b00);
     --sys-color-inverse-primary: light-dark(#f8ffb9, #383f00);
-    --sys-color-primary-fixed: light-dark(#dfe995, #dfe995);
+    --sys-color-primary-fixed: light-dark(#ddeb78, #ddeb78);
     --sys-color-on-primary-fixed: light-dark(#3c4300, #3c4300);
-    --sys-color-primary-fixed-dim: light-dark(#d1db88, #d1db88);
-    --sys-color-on-primary-fixed-variant: light-dark(#58601b, #58601b);
-    --sys-color-secondary-fixed: light-dark(#dde1f9, #dde1f9);
-    --sys-color-on-secondary-fixed: light-dark(#3a3f51, #3a3f51);
-    --sys-color-secondary-fixed-dim: light-dark(#cfd3eb, #cfd3eb);
-    --sys-color-on-secondary-fixed-variant: light-dark(#565b6f, #565b6f);
+    --sys-color-primary-fixed-dim: light-dark(#cfdd6b, #cfdd6b);
+    --sys-color-on-primary-fixed-variant: light-dark(#576100, #576100);
+    --sys-color-secondary-fixed: light-dark(#dbe1ff, #dbe1ff);
+    --sys-color-on-secondary-fixed: light-dark(#353e5d, #353e5d);
+    --sys-color-secondary-fixed-dim: light-dark(#cad3f9, #cad3f9);
+    --sys-color-on-secondary-fixed-variant: light-dark(#515a7b, #515a7b);
     --sys-color-tertiary-fixed: light-dark(#a7b4ff, #a7b4ff);
     --sys-color-on-tertiary-fixed: light-dark(#001564, #001564);
     --sys-color-tertiary-fixed-dim: light-dark(#95a6fd, #95a6fd);
