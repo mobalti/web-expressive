@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+- Added amber and emerald color schemes in neutral, soft, bright, and bold variants.
+- Refined the source colors and generated tokens across the existing color schemes for greater consistency.
+- Updated the CSS export count check for the expanded scheme collection.
+
 ## 1.2.0
 
 - Replaced the dual `schemes/` and `schemes/alpha/` collections with a single unified collection of 49 light and dark color schemes directly under `schemes/`.
