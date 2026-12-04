@@ -117,262 +117,262 @@
   },
   "CDN Core": {
     "prefix": "cdn-core",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/core.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/core.css\" />"],
     "description": "Load the core foundation (reset + essential tokens)"
   },
   "CDN Component Button": {
     "prefix": "cdn-component-button",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/button.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/button.css\" />"],
     "description": "Load the Button component styles"
   },
   "CDN Component Switch": {
     "prefix": "cdn-component-switch",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/switch.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/switch.css\" />"],
     "description": "Load the Switch component styles"
   },
   "CDN Scheme Monochromatic": {
     "prefix": "cdn-scheme-monochromatic",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/monochromatic.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/monochromatic.css\" />"],
     "description": "Load the monochromatic scheme"
   },
   "CDN Scheme Fuchsia Neutral": {
     "prefix": "cdn-scheme-fuchsia-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/fuchsia-neutral.css\" />"],
     "description": "Load the fuchsia-neutral scheme"
   },
   "CDN Scheme Fuchsia Soft": {
     "prefix": "cdn-scheme-fuchsia-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/fuchsia-soft.css\" />"],
     "description": "Load the fuchsia-soft scheme"
   },
   "CDN Scheme Fuchsia Bright": {
     "prefix": "cdn-scheme-fuchsia-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/fuchsia-bright.css\" />"],
     "description": "Load the fuchsia-bright scheme"
   },
   "CDN Scheme Fuchsia Bold": {
     "prefix": "cdn-scheme-fuchsia-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/fuchsia-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/fuchsia-bold.css\" />"],
     "description": "Load the fuchsia-bold scheme"
   },
   "CDN Scheme Pink Neutral": {
     "prefix": "cdn-scheme-pink-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/pink-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/pink-neutral.css\" />"],
     "description": "Load the pink-neutral scheme"
   },
   "CDN Scheme Pink Soft": {
     "prefix": "cdn-scheme-pink-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/pink-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/pink-soft.css\" />"],
     "description": "Load the pink-soft scheme"
   },
   "CDN Scheme Pink Bright": {
     "prefix": "cdn-scheme-pink-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/pink-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/pink-bright.css\" />"],
     "description": "Load the pink-bright scheme"
   },
   "CDN Scheme Pink Bold": {
     "prefix": "cdn-scheme-pink-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/pink-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/pink-bold.css\" />"],
     "description": "Load the pink-bold scheme"
   },
   "CDN Scheme Red Neutral": {
     "prefix": "cdn-scheme-red-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/red-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/red-neutral.css\" />"],
     "description": "Load the red-neutral scheme"
   },
   "CDN Scheme Red Soft": {
     "prefix": "cdn-scheme-red-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/red-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/red-soft.css\" />"],
     "description": "Load the red-soft scheme"
   },
   "CDN Scheme Red Bright": {
     "prefix": "cdn-scheme-red-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/red-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/red-bright.css\" />"],
     "description": "Load the red-bright scheme"
   },
   "CDN Scheme Red Bold": {
     "prefix": "cdn-scheme-red-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/red-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/red-bold.css\" />"],
     "description": "Load the red-bold scheme"
   },
   "CDN Scheme Orange Neutral": {
     "prefix": "cdn-scheme-orange-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/orange-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/orange-neutral.css\" />"],
     "description": "Load the orange-neutral scheme"
   },
   "CDN Scheme Orange Soft": {
     "prefix": "cdn-scheme-orange-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/orange-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/orange-soft.css\" />"],
     "description": "Load the orange-soft scheme"
   },
   "CDN Scheme Orange Bright": {
     "prefix": "cdn-scheme-orange-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/orange-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/orange-bright.css\" />"],
     "description": "Load the orange-bright scheme"
   },
   "CDN Scheme Orange Bold": {
     "prefix": "cdn-scheme-orange-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/orange-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/orange-bold.css\" />"],
     "description": "Load the orange-bold scheme"
   },
   "CDN Scheme Yellow Neutral": {
     "prefix": "cdn-scheme-yellow-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/yellow-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/yellow-neutral.css\" />"],
     "description": "Load the yellow-neutral scheme"
   },
   "CDN Scheme Yellow Soft": {
     "prefix": "cdn-scheme-yellow-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/yellow-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/yellow-soft.css\" />"],
     "description": "Load the yellow-soft scheme"
   },
   "CDN Scheme Yellow Bright": {
     "prefix": "cdn-scheme-yellow-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/yellow-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/yellow-bright.css\" />"],
     "description": "Load the yellow-bright scheme"
   },
   "CDN Scheme Yellow Bold": {
     "prefix": "cdn-scheme-yellow-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/yellow-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/yellow-bold.css\" />"],
     "description": "Load the yellow-bold scheme"
   },
   "CDN Scheme Chartreuse Neutral": {
     "prefix": "cdn-scheme-chartreuse-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/chartreuse-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/chartreuse-neutral.css\" />"],
     "description": "Load the chartreuse-neutral scheme"
   },
   "CDN Scheme Chartreuse Soft": {
     "prefix": "cdn-scheme-chartreuse-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/chartreuse-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/chartreuse-soft.css\" />"],
     "description": "Load the chartreuse-soft scheme"
   },
   "CDN Scheme Chartreuse Bright": {
     "prefix": "cdn-scheme-chartreuse-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/chartreuse-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/chartreuse-bright.css\" />"],
     "description": "Load the chartreuse-bright scheme"
   },
   "CDN Scheme Chartreuse Bold": {
     "prefix": "cdn-scheme-chartreuse-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/chartreuse-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/chartreuse-bold.css\" />"],
     "description": "Load the chartreuse-bold scheme"
   },
   "CDN Scheme Green Neutral": {
     "prefix": "cdn-scheme-green-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/green-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/green-neutral.css\" />"],
     "description": "Load the green-neutral scheme"
   },
   "CDN Scheme Green Soft": {
     "prefix": "cdn-scheme-green-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/green-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/green-soft.css\" />"],
     "description": "Load the green-soft scheme"
   },
   "CDN Scheme Green Bright": {
     "prefix": "cdn-scheme-green-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/green-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/green-bright.css\" />"],
     "description": "Load the green-bright scheme"
   },
   "CDN Scheme Green Bold": {
     "prefix": "cdn-scheme-green-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/green-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/green-bold.css\" />"],
     "description": "Load the green-bold scheme"
   },
   "CDN Scheme Teal Neutral": {
     "prefix": "cdn-scheme-teal-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/teal-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/teal-neutral.css\" />"],
     "description": "Load the teal-neutral scheme"
   },
   "CDN Scheme Teal Soft": {
     "prefix": "cdn-scheme-teal-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/teal-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/teal-soft.css\" />"],
     "description": "Load the teal-soft scheme"
   },
   "CDN Scheme Teal Bright": {
     "prefix": "cdn-scheme-teal-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/teal-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/teal-bright.css\" />"],
     "description": "Load the teal-bright scheme"
   },
   "CDN Scheme Teal Bold": {
     "prefix": "cdn-scheme-teal-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/teal-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/teal-bold.css\" />"],
     "description": "Load the teal-bold scheme"
   },
   "CDN Scheme Cyan Neutral": {
     "prefix": "cdn-scheme-cyan-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/cyan-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/cyan-neutral.css\" />"],
     "description": "Load the cyan-neutral scheme"
   },
   "CDN Scheme Cyan Soft": {
     "prefix": "cdn-scheme-cyan-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/cyan-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/cyan-soft.css\" />"],
     "description": "Load the cyan-soft scheme"
   },
   "CDN Scheme Cyan Bright": {
     "prefix": "cdn-scheme-cyan-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/cyan-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/cyan-bright.css\" />"],
     "description": "Load the cyan-bright scheme"
   },
   "CDN Scheme Cyan Bold": {
     "prefix": "cdn-scheme-cyan-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/cyan-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/cyan-bold.css\" />"],
     "description": "Load the cyan-bold scheme"
   },
   "CDN Scheme Blue Neutral": {
     "prefix": "cdn-scheme-blue-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/blue-neutral.css\" />"],
     "description": "Load the blue-neutral scheme"
   },
   "CDN Scheme Blue Soft": {
     "prefix": "cdn-scheme-blue-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/blue-soft.css\" />"],
     "description": "Load the blue-soft scheme"
   },
   "CDN Scheme Blue Bright": {
     "prefix": "cdn-scheme-blue-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/blue-bright.css\" />"],
     "description": "Load the blue-bright scheme"
   },
   "CDN Scheme Blue Bold": {
     "prefix": "cdn-scheme-blue-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/blue-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/blue-bold.css\" />"],
     "description": "Load the blue-bold scheme"
   },
   "CDN Scheme Indigo Neutral": {
     "prefix": "cdn-scheme-indigo-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/indigo-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/indigo-neutral.css\" />"],
     "description": "Load the indigo-neutral scheme"
   },
   "CDN Scheme Indigo Soft": {
     "prefix": "cdn-scheme-indigo-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/indigo-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/indigo-soft.css\" />"],
     "description": "Load the indigo-soft scheme"
   },
   "CDN Scheme Indigo Bright": {
     "prefix": "cdn-scheme-indigo-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/indigo-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/indigo-bright.css\" />"],
     "description": "Load the indigo-bright scheme"
   },
   "CDN Scheme Indigo Bold": {
     "prefix": "cdn-scheme-indigo-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/indigo-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/indigo-bold.css\" />"],
     "description": "Load the indigo-bold scheme"
   },
   "CDN Scheme Purple Neutral": {
     "prefix": "cdn-scheme-purple-neutral",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/purple-neutral.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/purple-neutral.css\" />"],
     "description": "Load the purple-neutral scheme"
   },
   "CDN Scheme Purple Soft": {
     "prefix": "cdn-scheme-purple-soft",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/purple-soft.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/purple-soft.css\" />"],
     "description": "Load the purple-soft scheme"
   },
   "CDN Scheme Purple Bright": {
     "prefix": "cdn-scheme-purple-bright",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/purple-bright.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/purple-bright.css\" />"],
     "description": "Load the purple-bright scheme"
   },
   "CDN Scheme Purple Bold": {
     "prefix": "cdn-scheme-purple-bold",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/purple-bold.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/purple-bold.css\" />"],
     "description": "Load the purple-bold scheme"
   },
   "Web Expressive Starter": {
@@ -392,13 +392,13 @@
       "    <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400..700&display=swap\" />",
       "",
       "    <!-- 2. Core (reset + tokens) -->",
-      "    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/core.css\" />",
+      "    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/core.css\" />",
       "",
       "    <!-- 3. A color scheme -->",
-      "    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/schemes/${2|fuchsia-soft,monochromatic,pink-soft,red-soft,orange-soft,yellow-soft,chartreuse-soft,green-soft,teal-soft,cyan-soft,blue-soft,indigo-soft,purple-soft|}.css\" />",
+      "    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/schemes/${2|fuchsia-soft,monochromatic,pink-soft,red-soft,orange-soft,yellow-soft,chartreuse-soft,green-soft,teal-soft,cyan-soft,blue-soft,indigo-soft,purple-soft|}.css\" />",
       "",
       "    <!-- 4. Components (as needed) -->",
-      "    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/button.css\" />",
+      "    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/button.css\" />",
       "",
       "    <style>",
       "      html {",
@@ -419,47 +419,47 @@
   },
   "CDN Component Connected Button Group": {
     "prefix": "cdn-component-connected-button-group",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/connected-button-group.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/connected-button-group.css\" />"],
     "description": "Load the Connected Button Group component styles"
   },
   "CDN Component Icon Button": {
     "prefix": "cdn-component-icon-button",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/icon-button.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/icon-button.css\" />"],
     "description": "Load the Icon Button component styles"
   },
   "CDN Component Standard Button Group": {
     "prefix": "cdn-component-standard-button-group",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/standard-button-group.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/standard-button-group.css\" />"],
     "description": "Load the Standard Button Group component styles"
   },
   "CDN Component Toggle Button": {
     "prefix": "cdn-component-toggle-button",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/toggle-button.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/toggle-button.css\" />"],
     "description": "Load the Toggle Button component styles"
   },
   "CDN Component Toggle Icon Button": {
     "prefix": "cdn-component-toggle-icon-button",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/toggle-icon-button.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/toggle-icon-button.css\" />"],
     "description": "Load the Toggle Icon Button component styles"
   },
   "CDN Component FAB": {
     "prefix": "cdn-component-fab",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/fab.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/fab.css\" />"],
     "description": "Load the FAB component styles"
   },
   "CDN Component Extended FAB": {
     "prefix": "cdn-component-extended-fab",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/components/extended-fab.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/components/extended-fab.css\" />"],
     "description": "Load the Extended FAB component styles"
   },
   "CDN Shape Clip Tokens": {
     "prefix": "cdn-shape-clip",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/shapes/clip-tokens.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/shapes/clip-tokens.css\" />"],
     "description": "Load the Clip tokens for expressive shapes"
   },
   "CDN Shape Mask Tokens": {
     "prefix": "cdn-shape-mask",
-    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.0/dist/shapes/mask-tokens.css\" />"],
+    "body": ["<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/web-expressive@1.2.2/dist/shapes/mask-tokens.css\" />"],
     "description": "Load the Mask tokens for expressive shapes"
   }
 }
