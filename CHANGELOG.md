@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.3
+
+- Prevented buttons from stretching to fill grid rows.
+- Changed disabled controls to use the default cursor, matching Material behavior.
+- Updated scheme documentation and examples for Amber and Emerald and synchronized CDN references for this release.
+
 ## 1.2.2
 
 - Updated the README CDN examples to use version 1.2.2.
