@@ -106,7 +106,7 @@
       --_background: oklch(from var(--sys-color-on-surface) l c h / 10%);
       --_border: none;
       --_border-radius: var(--_button-corner);
-      --_cursor: not-allowed;
+      --_cursor: default;
       --_color: oklch(from var(--sys-color-on-surface) l c h / 38%);
       --_state: oklch(from var(--sys-color-on-primary) l c h / 8%);
 

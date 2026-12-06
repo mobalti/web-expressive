@@ -78,7 +78,7 @@
 
     &:has(.input:disabled) {
       --_background: oklch(from var(--sys-color-on-surface) l c h / 10%);
-      --_cursor: not-allowed;
+      --_cursor: default;
       --_color: oklch(from var(--sys-color-on-surface) l c h / 38%);
       --_state: none;
 
