@@ -21,6 +21,7 @@
     padding-inline: var(--_padding-inline);
     padding-block: var(--_padding-block);
     inline-size: fit-content;
+    block-size: fit-content;
     min-block-size: var(--_min-block-size);
     color: var(--_color);
     font: var(--_font);
